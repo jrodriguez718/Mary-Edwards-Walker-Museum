@@ -106,7 +106,7 @@ body {
     margin: 0;
     min-height: 100vh;
 
-    background-image: url("images/exhibit-wall.png");
+    background-image: url("exhibit-wall.png");
 
     /* Fill the entire screen */
     background-size: cover;
