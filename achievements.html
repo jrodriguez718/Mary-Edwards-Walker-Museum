@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Achievements - Mary Edwards Walker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body class="exhibit-page">
+<main class="exhibit-container">
+
+    <h1>HER ACHIEVEMENTS</h1>
+
+    <button class="picture-button honor-frame" data-popup="badgesPopup">
+        <img src="images/badges_framed.png" alt="Mary Edwards Walker's Medal of Honor">
+    </button>
+
+    <button class="picture-button diploma-frame" data-popup="honorsPopup">
+        <img src="images/honor_framed.png" alt="Mary Edwards Walker's honors">
+    </button>
+
+    <button class="picture-button plaque-frame" data-popup="achievementsPopup">
+        <img src="images/plaque_framed.png" alt="Information about her achievements">
+    </button>
+
+    <!-- MEDAL OF HONOR POPUP -->
+    <dialog class="popup" id="badgesPopup">
+        <div class="popup-content">
+            <button class="popup-close" data-close>×</button>
+            <h2>Her Medal of Honor</h2>
+
+            <p>
+                On November 11, 1865, President Andrew Johnson awarded Mary Edwards
+                Walker the Medal of Honor for her service during the Civil War.
+                She became the first woman to receive the award and remains the
+                only woman to have received it. The official military citation
+                recognized her medical service to sick and wounded soldiers and
+                the hardships she endured as a prisoner of war.
+            </p>
+
+            <p class="source-credit">
+                Source: U.S. Army Medical Department Center of History and Heritage.
+            </p>
+        </div>
+    </dialog>
+
+    <!-- OTHER ACCOMPLISHMENTS POPUP -->
+    <dialog class="popup" id="honorsPopup">
+        <div class="popup-content">
+            <button class="popup-close" data-close>×</button>
+            <h2>Her Other Accomplishments</h2>
+
+            <p>
+                Walker's accomplishments extended beyond her military service.
+                She advocated for women's rights, supported women's suffrage,
+                promoted clothing reform, and worked to secure pensions for
+                wartime nurses. She also published books and traveled to speak
+                about her experiences and beliefs.
+            </p>
+
+            <p class="source-credit">
+                Source: National Park Service; National Women's History Museum.
+            </p>
+        </div>
+    </dialog>
+
+    <!-- ACHIEVEMENTS PLAQUE POPUP -->
+    <dialog class="popup plaque-popup" id="achievementsPopup">
+        <div class="popup-content">
+            <button class="popup-close" data-close>×</button>
+            <h2>Her Achievements</h2>
+
+            <p>
+                One of Mary Edwards Walker's greatest achievements was receiving
+                the Medal of Honor for her service during the Civil War.
+                President Andrew Johnson awarded her the medal on November 11,
+                1865, recognizing her dedication to treating wounded soldiers
+                and the hardships she experienced as a prisoner of war.
+                She became the first woman to receive the award.
+            </p>
+
+            <p>
+                Her recognition did not last without controversy. In 1917,
+                during a government review of Medal of Honor recipients,
+                Walker's name was removed from the official Medal of Honor Roll.
+                The review questioned awards given to people who did not meet
+                the military service requirements then being applied.
+                Walker refused to surrender her medal and continued wearing it
+                throughout her life.
+            </p>
+
+            <p>
+                In 1977, the Army restored Walker's Medal of Honor after a review
+                of her case. She remains the only woman to have received the
+                award. Her accomplishments in medicine, military service, and
+                women's rights continue to make her an important figure in
+                American history.
+            </p>
+
+            <div class="popup-source">
+                <strong>Sources:</strong>
+                <ul>
+                    <li><a href="https://achh.army.mil/regiment/moh-bios-walker/" target="_blank">U.S. Army Medical Department Center of History and Heritage</a></li>
+                    <li><a href="https://www.nps.gov/people/mary-walker.htm" target="_blank">National Park Service</a></li>
+                    <li><a href="https://womenshistory.si.edu/blog/dr-mary-edwards-walker-recognized-new-us-quarter" target="_blank">Smithsonian American Women's History Museum</a></li>
+                </ul>
+            </div>
+        </div>
+    </dialog>
+
+    <a href="index.html" class="return-button">Return to Main Museum</a>
+
+</main>
+</body>
+</html>

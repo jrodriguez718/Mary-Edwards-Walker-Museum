@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Civil War - Mary Edwards Walker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body class="exhibit-page">
+<main class="exhibit-container">
+
+    <h1>HER CIVIL WAR SERVICE</h1>
+
+    <button class="picture-button honor-frame" data-popup="warServicePopup">
+        <img src="images/civil-war.png" alt="Mary Edwards Walker during the Civil War">
+    </button>
+
+    <button class="picture-button diploma-frame" data-popup="capturePopup">
+        <img src="images/walker-framed.png" alt="Mary Edwards Walker">
+    </button>
+
+    <button class="picture-button plaque-frame" data-popup="civilWarPopup">
+        <img src="images/plaque_framed.png" alt="Information about her Civil War service">
+    </button>
+
+    <!-- WAR SERVICE POPUP -->
+    <dialog class="popup" id="warServicePopup">
+        <div class="popup-content">
+            <button class="popup-close" data-close>×</button>
+            <h2>Her Service During the War</h2>
+
+            <p>
+                When the Civil War began in 1861, Walker traveled to Washington,
+                D.C., hoping to serve as a surgeon for the Union Army. The Army
+                denied her an official commission because she was a woman.
+                Instead of giving up, she volunteered at the U.S. Patent Office
+                Hospital and later treated wounded soldiers near the front lines.
+                In 1863, she became a Contract Acting Assistant Surgeon with
+                the 52nd Ohio Infantry.
+            </p>
+
+            <p class="source-credit">
+                Source: National Park Service; Smithsonian American Women's History Museum.
+            </p>
+        </div>
+    </dialog>
+
+    <!-- CAPTURE POPUP -->
+    <dialog class="popup" id="capturePopup">
+        <div class="popup-content">
+            <button class="popup-close" data-close>×</button>
+            <h2>Her Capture and Imprisonment</h2>
+
+            <p>
+                Walker sometimes crossed into Confederate-controlled territory
+                to provide medical treatment to civilians and soldiers.
+                On April 10, 1864, Confederate forces captured her and sent her
+                to Castle Thunder military prison in Richmond, Virginia.
+                She was released on August 12, 1864, through a prisoner exchange.
+                During her imprisonment, she became seriously ill and suffered
+                lasting damage to her eyesight.
+            </p>
+
+            <p class="source-credit">
+                Source: National Park Service; Smithsonian American Women's History Museum.
+            </p>
+        </div>
+    </dialog>
+
+    <!-- CIVIL WAR PLAQUE POPUP -->
+    <dialog class="popup plaque-popup" id="civilWarPopup">
+        <div class="popup-content">
+            <button class="popup-close" data-close>×</button>
+            <h2>Her Civil War Service</h2>
+
+            <p>
+                Mary Edwards Walker's service during the American Civil War
+                demonstrated her determination to help others despite the
+                discrimination she experienced. When she first volunteered
+                in 1861, the Union Army refused to officially appoint her as
+                a surgeon because she was a woman. She continued providing
+                medical care anyway, volunteering at military hospitals and
+                treating wounded soldiers near the front lines.
+            </p>
+
+            <p>
+                Her medical work eventually earned her a position as a
+                Contract Acting Assistant Surgeon with the 52nd Ohio Infantry.
+                In addition to treating soldiers, Walker sometimes crossed
+                into Confederate-controlled territory to provide medical
+                assistance to civilians. During one of these trips, she was
+                captured by Confederate forces on April 10, 1864.
+            </p>
+
+            <p>
+                Walker was imprisoned at Castle Thunder in Richmond, Virginia.
+                She became seriously ill during her imprisonment and suffered
+                lasting damage to her eyesight. She was released on August 12,
+                1864, through a prisoner exchange. After her release, she
+                continued providing medical assistance to the Union Army.
+                Her dedication and service during the war later became
+                important reasons for her receiving the Medal of Honor.
+            </p>
+
+            <div class="popup-source">
+                <strong>Sources:</strong>
+                <ul>
+                    <li><a href="https://www.nps.gov/rich/learn/historyculture/dr-mary-edwards-walker.htm" target="_blank">National Park Service</a></li>
+                    <li><a href="https://womenshistory.si.edu/blog/dr-mary-edwards-walker-recognized-new-us-quarter" target="_blank">Smithsonian American Women's History Museum</a></li>
+                    <li><a href="https://www.womenshistory.org/education-resources/biographies/mary-edwards-walker" target="_blank">National Women's History Museum</a></li>
+                </ul>
+            </div>
+        </div>
+    </dialog>
+
+    <a href="index.html" class="return-button">Return to Main Museum</a>
+
+</main>
+</body>
+</html>
